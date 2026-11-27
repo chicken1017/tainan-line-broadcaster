@@ -1,0 +1,5 @@
+gradio>=5.0,<6
+requests>=2.31
+pandas>=2.0
+line-bot-sdk>=3.11
+uvicorn>=0.30
